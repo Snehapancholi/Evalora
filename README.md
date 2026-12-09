@@ -42,6 +42,3 @@ Evalora is an AI-powered Customer Support Quality Assurance platform that evalua
 - AI model comparison
 - Regression testing
 
-## Project Status
-
-Under Development.
