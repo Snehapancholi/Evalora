@@ -1,0 +1,19 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg18
+    container_name: evalora-db
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: evalora
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+
+    ports:
+      - "5433:5432"
+
+    volumes:
+      - evalora_pgdata:/var/lib/postgresql
+
+volumes:
+  evalora_pgdata:

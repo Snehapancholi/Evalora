@@ -1,0 +1,11 @@
+
+Customer: Hello, I received my order three days ago, and I would like to return it.
+Agent: Hello! I'd be happy to help you with that.
+Customer: Am I eligible for a return?
+Agent: Yes. Our return policy allows returns within 7 calendar days from the date of delivery.
+Customer: Great. What should I do next?
+Agent: Please submit a return request through your account. Once the request is submitted, our team will guide you through the return process.
+Customer: Will I receive a refund?
+Agent: Refunds are processed according to our refund policy after the returned product is received and inspected.
+Customer: Understood. Thank you for your help.
+Agent: You're welcome! Have a great day.

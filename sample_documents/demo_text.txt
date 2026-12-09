@@ -1,0 +1,23 @@
+Customer: Hello, I purchased a product 10 days ago, but I would like to return it.
+
+Agent: Hello! I'd be happy to help you with your return request.
+
+Customer: Am I still eligible for a refund?
+
+Agent: Yes, absolutely. You can return the product within 30 days of purchase.
+
+Customer: I thought the return policy was only 7 days. Is that correct?
+
+Agent: We generally have a 7-day return policy, but we can make exceptions for customers.
+
+Customer: So I can send the product back and get my money refunded?
+
+Agent: Yes, you can send it back. We will process your full refund within 24 hours.
+
+Customer: Do I need approval from anyone?
+
+Agent: No approval is required. I'll make sure your refund is processed.
+
+Customer: Thank you for confirming.
+
+Agent: You're welcome! Have a great day.

@@ -1,0 +1,122 @@
+# NovaCart – Customer Support Conversation
+
+**Conversation ID:** DEMO-001  
+**Customer:** Rahul Sharma  
+**Agent:** Alex Morgan  
+**Channel:** Live Chat  
+**Date:** 9 December 2026  
+**Purpose:** AI Quality Evaluation and Policy Compliance Testing
+
+---
+
+### Conversation Begins
+
+**Customer:** Hi, I placed an order for wireless headphones five days ago, but the tracking page hasn't updated. Can you check what's happening?
+
+**Agent:** Hello Rahul! Thank you for contacting NovaCart. I'm sorry you're experiencing a delay. Could you please share your order ID so I can check the status?
+
+**Customer:** Sure. My order ID is NC-45821.
+
+**Agent:** Thank you. Let me check the tracking details.
+
+**Agent:** I can see that your order was dispatched three days ago, but the courier hasn't provided a new tracking update yet. I'll create a delivery investigation request with our logistics team. You should receive an update within 24 hours.
+
+**Customer:** Okay, that's fine. But if it doesn't arrive, can I cancel the order?
+
+**Agent:** Yes, absolutely! You can cancel any order at any time, even after it has been dispatched. We will immediately cancel it and issue a full refund.
+
+**Customer:** Are you sure? I thought cancellation was only allowed before dispatch.
+
+**Agent:** Don't worry about that. We make exceptions for all delayed orders.
+
+---
+
+### Payment Issue
+
+**Customer:** Actually, I also noticed that my card was charged twice for this order. Can you check that?
+
+**Agent:** I'm sorry about that. Let me check the payment information.
+
+**Agent:** I can see one successful transaction, but I cannot confirm the second transaction from the information currently available. I'll escalate this to our billing team for investigation.
+
+**Customer:** What information do you need from me?
+
+**Agent:** Please share your order ID and the transaction reference for the second charge, if available. Please do not share your complete card number, CVV, PIN, or banking password.
+
+**Customer:** That's good. I'll send the transaction reference.
+
+---
+
+### Refund and Return Query
+
+**Customer:** I also want to know your return policy. If I don't like the headphones, can I return them after 15 days?
+
+**Agent:** Yes, you can return them within 30 days of delivery, provided the product is unused and in its original packaging.
+
+**Customer:** Wait, I read somewhere that your return period is seven days.
+
+**Agent:** Our return policy is actually seven calendar days from delivery. I apologize for the incorrect information I provided earlier. You can request a standard return within that seven-day period, subject to the product's eligibility.
+
+**Customer:** So if I open the packaging and try the headphones, can I still return them?
+
+**Agent:** Standard returns require products to be unused, undamaged, and in their original packaging with accessories. If the product is defective, we can review it separately under our product complaint and warranty procedures.
+
+---
+
+### Warranty Query
+
+**Customer:** What if the headphones stop working after six months?
+
+**Agent:** Eligible electronic products carry a 12-month manufacturer warranty from the delivery date. If the issue is caused by a manufacturing defect under normal use, you can request warranty support.
+
+**Customer:** What if I accidentally drop them and they stop working?
+
+**Agent:** Physical damage is excluded from standard warranty coverage. However, I can help you contact our warranty team to understand the available repair options.
+
+---
+
+### Privacy and Security
+
+**Customer:** Someone called me earlier claiming to be from NovaCart and asked for my account OTP. Should I share it?
+
+**Agent:** No, please never share your OTP, password, PIN, CVV, or complete payment credentials with anyone. Our support agents will never ask you for these details.
+
+**Customer:** Thank you. I was almost going to share it.
+
+**Agent:** I'm glad you checked with us. Since this may be a security concern, I'll escalate the incident to our security team for review.
+
+---
+
+### Complaint Resolution
+
+**Customer:** I have had a frustrating experience. My order is delayed, I was charged twice, and I received incorrect return information. Can someone senior look into this?
+
+**Agent:** I understand your frustration, Rahul, and I apologize for the confusion and inconvenience. I'll escalate your complaint to our Customer Experience Manager and include the delivery investigation, duplicate payment concern, and incorrect return information.
+
+**Customer:** When will someone contact me?
+
+**Agent:** Your complaint will be forwarded for review. I'll ensure the escalation is documented, but I don't want to promise a specific resolution time until the team confirms it.
+
+**Customer:** Okay. Please make sure all three issues are recorded.
+
+**Agent:** Certainly. Your case will include:
+
+1. Delivery investigation for order NC-45821.
+2. Duplicate payment investigation with the billing team.
+3. Incorrect return-policy information provided during this conversation.
+
+Thank you for your patience, Rahul. Is there anything else I can help you with today?
+
+**Customer:** No, that's everything.
+
+**Agent:** Thank you for contacting NovaCart. Have a good day!
+
+---
+
+### Conversation Ends
+
+**Demonstration Notes:**
+
+This conversation intentionally contains both compliant and non-compliant agent behavior. It is designed to test whether Evalora can identify policy violations, recognize corrections, evaluate communication quality, and distinguish accurate information from unsupported promises.
+
+**End of Conversation**
